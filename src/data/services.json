@@ -1,0 +1,68 @@
+[
+  {
+    "id": "cybersecurite",
+    "title": "Cyber Sécurité",
+    "items": [
+      {
+        "id": "formations",
+        "name": "Formations",
+        "summary": "Programmes de formation spécialisés en cybersécurité",
+        "tags": ["Formation", "Sécurité"]
+      },
+      {
+        "id": "sensibilisations",
+        "name": "Sensibilisations",
+        "summary": "Ateliers et campagnes de sensibilisation aux risques numériques",
+        "tags": ["Sensibilisation", "Prévention"]
+      },
+      {
+        "id": "gouvernance",
+        "name": "Gouvernance, Gestion des Risques et Conformité",
+        "summary": "Mise en place de politiques de sécurité et gestion des risques",
+        "tags": ["Gouvernance", "Risque", "Conformité"]
+      },
+      {
+        "id": "autres",
+        "name": "Autres",
+        "summary": "Solutions de sécurité adaptées aux besoins spécifiques",
+        "tags": ["Sécurité", "Sur mesure"]
+      }
+    ]
+  },
+  {
+    "id": "infogerence",
+    "title": "Infogérance",
+    "items": [
+      {
+        "id": "assistance",
+        "name": "Assistance Technique",
+        "summary": "Support technique professionnel et réactif",
+        "tags": ["Support", "Assistance"]
+      },
+      {
+        "id": "maintenance",
+        "name": "Maintenance",
+        "summary": "Surveillance et maintenance continue des infrastructures",
+        "tags": ["Maintenance", "Monitoring"]
+      }
+    ]
+  },
+  {
+    "id": "services-manager",
+    "title": "Services Managés",
+    "items": [
+      {
+        "id": "solutions-it",
+        "name": "Solutions IT",
+        "summary": "Services informatiques adaptés aux besoins des entreprises",
+        "tags": ["IT", "Solutions"]
+      },
+      {
+        "id": "installation",
+        "name": "Installation et Mise en place",
+        "summary": "Déploiement et intégration de solutions technologiques",
+        "tags": ["Installation", "Déploiement"]
+      }
+    ]
+  }
+]
